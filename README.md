@@ -48,7 +48,7 @@ This project contains three interactive Tableau dashboards.
 
 Provides an overall summary of business performance through revenue, profit, orders, customers, average order value, monthly revenue trends, category-wise sales, payment methods and order status.
 
-![Executive Sales Overview](Executive%20Sales%20Overview.png)
+![Executive Sales Overview](Executive%20sales%20overview.png)
 
 ### 2. Product & Sales Intelligence
 
